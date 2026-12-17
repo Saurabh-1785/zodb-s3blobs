@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.2 (unreleased)
+
+- The README and the package description carry the product name Cloudbrine Database S3 Blobs.
+  The package name stays `zodb-s3blobs`.
+
 ## 1.2.1
 
 - Log why blob downloads fail. Every failed attempt on the download client
